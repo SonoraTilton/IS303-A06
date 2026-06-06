@@ -1,0 +1,16 @@
+I used the weather dataset for this build. It went over weather patterns in big cities in Utah,
+including Provo, Logan, Salt Lake City, St. George, Park City, and Ogden. It had 36 rows of data
+before cleaning, and 7 columns, indluding city, month, average high temperature in fahrenheit, 
+average low temperature in fahrenheit, precipitation in inches, snowfall in inches, and average
+humidity percentage. I got this dataset from the listed build options.
+
+I learned that St. George almost never gets snow, as it had an average snowfall of 0.0 inches,
+as shown in my bar chart. I also learned that Park City is extremely cold, like Logan and Ogden,
+but more temperate than either of those cities in the Summer. I found this through my average
+highest temperature process. Park City came out with an average high of only 77.
+
+This data could be misleading because it only takes into account the first 6 months of the year.
+It is possible that St. George typically gets snow in November or December, and that this
+information was not expressed in the data and analysis. Similarly, while looking over the data,
+I noticed that there is a 7th Provo listed in the mix with St. George, and there were only 5
+St. George rows listed. This is likely a naming error and could skew the numbers.
